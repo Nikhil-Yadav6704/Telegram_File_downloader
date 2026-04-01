@@ -1,0 +1,9 @@
+# Telegram Downloader Dependencies
+# Core requirements
+telethon>=1.28.0
+tqdm>=4.64.0
+aiofiles>=23.0.0
+
+# Performance boosters
+cryptg>=0.4.0          # Faster encryption (significant speed boost)
+hachoir>=3.1.0         # Better file type detection
