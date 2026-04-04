@@ -4,8 +4,8 @@
 # ===========================================
 # BASIC SETTINGS
 # ===========================================
-API_ID = '9513638'  # Your API ID from https://my.telegram.org/apps
-API_HASH = 'a318e3ebc4847a7625b9b69571125cff'  # Your API Hash
+API_ID = ''  # Your API ID from https://my.telegram.org/apps
+API_HASH = ''  # Your API Hash
 DOWNLOAD_PATH = './OS/'
 
 # ===========================================
